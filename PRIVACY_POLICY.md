@@ -174,7 +174,7 @@ Export your data in a machine-readable format (JSON)
 - **Notifications:** Disable in-app notification settings
 - **Marketing:** Unsubscribe from promotional emails
 
-**To exercise these rights, contact us at:** [support@travelwhen.com]
+**To exercise these rights, contact us at:** [dev.talhagurbuz@gmail.com]
 
 ---
 
@@ -263,8 +263,8 @@ We may update this Privacy Policy from time to time. Changes will be posted in t
 
 If you have questions or concerns about this Privacy Policy:
 
-**Email:** support@travelwhen.com  
-**Address:** [Your Company Address]  
+**Email:** dev.talhagurbuz@gmail.com  
+**Address:** Gaziosmanpasa / Istanbul 34250
 **Website:** [Your Website URL]
 
 ---

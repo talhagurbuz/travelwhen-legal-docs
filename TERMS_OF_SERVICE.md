@@ -40,7 +40,7 @@ TravelWhen is a mobile application that provides:
 ### 3.3 Account Termination
 You may delete your account at any time through:
 - **App Settings** → **Delete Account**
-- **Email Request:** support@travelwhen.com
+- **Email Request:** dev.talhagurbuz@gmail.com
 
 We may suspend or terminate your account if you violate these Terms.
 
@@ -296,8 +296,8 @@ These Terms, along with the Privacy Policy, constitute the entire agreement betw
 
 ## 19. Contact Information
 
-**Email:** support@travelwhen.com  
-**Address:** [Your Company Address]  
+**Email:** dev.talhagurbuz@gmail.com  
+**Address:** Gaziosmanpasa / Istanbul 34250
 **Website:** [Your Website URL]
 
 For **legal inquiries:**  

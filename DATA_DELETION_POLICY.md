@@ -33,7 +33,7 @@ At TravelWhen, we respect your right to control your personal data. This Data De
 
 If you cannot access the app, email us at:
 
-**Email:** support@travelwhen.com  
+**Email:** dev.talhagurbuz@gmail.com  
 **Subject:** "Data Deletion Request"  
 **Include:**
 - Your registered email address
@@ -187,7 +187,7 @@ Under GDPR, you can request deletion of **specific data** without deleting your 
 - Delete location history
 
 **How to Request:**
-Email us at: support@travelwhen.com with your specific request.
+Email us at: dev.talhagurbuz@gmail.com with your specific request.
 
 **Response Time:** Within 30 days
 
@@ -198,7 +198,7 @@ Email us at: support@travelwhen.com with your specific request.
 ### 9.1 Right to Data Portability
 Before deleting your account, you can request a copy of your data:
 
-**Email:** support@travelwhen.com  
+**Email:** dev.talhagurbuz@gmail.com  
 **Subject:** "Data Export Request"
 
 **We will provide:**
@@ -265,16 +265,15 @@ We maintain an **anonymized log** of deletion requests for compliance purposes:
 
 ## 14. Contact for Data Deletion
 
-**Email:** support@travelwhen.com  
+**Email:** dev.talhagurbuz@gmail.com 
 **Subject:** "Data Deletion Request"
 
 **Data Protection Officer (EU):**  
 **Email:** dpo@travelwhen.com
 
 **Mailing Address:**  
-[Your Company Name]  
-[Your Company Address]  
-[City, State, ZIP]
+TalhaGURBUZ
+Gaziosmanpasa / Istanbul 34250
 
 ---
 
@@ -312,5 +311,5 @@ At TravelWhen, we are committed to:
 
 **TravelWhen - Travel smarter with weather-based activity suggestions.**
 
-**Questions? Email us at support@travelwhen.com**
+**Questions? Email us at dev.talhagurbuz@gmail.com**
 
